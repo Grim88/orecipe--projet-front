@@ -1,0 +1,1 @@
+Instruction de l'exercice fourni par le centre de formation
